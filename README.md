@@ -1,3 +1,5 @@
+
+
 # Intro
 A sample code to grab frames from a video using OpenCV, and then to create a video by encoding these frames in H.264 using FFmpeg.
 
@@ -9,6 +11,8 @@ Steps for an out-of-source build.
     cd build
     cmake ..
     make
+
+Run the built executable with `<input> <output> <numberOfFramesToEncode>`.
 
 # Dependencies
 
@@ -25,4 +29,3 @@ This code is dependent on, well, OpenCV and FFmpeg. Especially FFmpeg API seems 
 - libpostproc    53.  3.100
 
 And OpenCV 2.4.9.
-
